@@ -1,20 +1,4 @@
-[Home](../README.md) | [History and Motivation](../01-history-and-motivation/README.md)
-| [Technology Overview](../02-technology-overview/README.md)
-| [Installation and Set Up](../03-installation-and-set-up/README.md)
-| [Using 3rd Party Containers](../04-using-3rd-party-containers/README.md)
-| [Example Web Application](../05-example-web-application/README.md)
-| [Building Container Images](../06-building-container-images/README.md)
-| [Container Registries](../07-container-registries/README.md)
-| [Running Containers](../08-running-containers/README.md)
-| [Container Security](../09-container-security/README.md)
-| [Interacting with Docker Objects](../10-interacting-with-docker-objects/README.md)
-| [Development Workflows](../11-development-workflow/README.md)
-| [Deploying Containers](../12-deploying-containers/README.md)
-
----
-
 # Development Workflow
-
 ## Development Environment
 
 Because we are running our application within containers, we need a way to quickly iterate and make changes to them. Some of our tactics in `06-building-container-images` help here (e.g. protecting the layer cache) so that images build quickly, but we can do better.
